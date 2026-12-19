@@ -1,4 +1,4 @@
-name: 9-14 KASIM ARASI MUFIT HOCANIN KOKLU IFADELER ODEVI - Gunluk Cevap Anahtari E-Posta
+name: 19-25 ARALIK ARASI MUFIT HOCA ODEVLER - Gunluk Cevap Anahtari E-Posta
 
 on:
   schedule:
@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: 'Gonderilecek Gun Numarasi (1-6, bos birakilirsa bugunun gunu gonderilir)'
+        description: 'Gonderilecek Gun Numarasi (1-7, bos birakilirsa bugunun gunu gonderilir)'
         required: false
         default: ''
       force:
